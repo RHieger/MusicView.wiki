@@ -8,6 +8,9 @@ This repository contains the code base for the MusicView project, which was crea
 
 I will be adding further documentation, ancillary resources, etc., as I progress on the project.
 
+[See Original Project Proposal](https://github.com/RHieger/js-5-8/wiki/Proposed-Final-Project)  
+
+
 ***
 [Return to Repository Index](https://github.com/RHieger/MusicView)  
 
